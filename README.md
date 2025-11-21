@@ -4,13 +4,34 @@
 ---
 
 ### 👨‍💻 About Me  
-- 🔭 I’m currently working on **Customer Behaviour Analysis**  
-- 🌱 Learning **Machine Learning, Algorithms, SEO & Analytics**  
-- 👨‍💻 Check out all my projects: **https://github.com/mayurbsomayaji**  
-- 📝 I write articles on: **https://medium.com/@mayursomayaji132**  
-- 💬 Ask me about **ETL, Feature Engineering, EDA, Data Analysis, ML pipelines**  
-- 📫 Reach me at: **mayursomayaji48@gmail.com**  
-- 📄 My Resume: **https://drive.google.com/file/d/1zxDCt2rl2EAYDpAn3xfNTGznieylAhXZ/view?usp=drive_link**
+
+<p align="left">
+
+🌐 &nbsp; <img src="https://img.icons8.com/fluency/48/domain.png" width="22" /> &nbsp;  
+I’m currently working on <b>Customer Behaviour Analysis</b>  
+
+📘 &nbsp; <img src="https://img.icons8.com/color/48/learning.png" width="22" /> &nbsp;  
+I’m learning <b>Machine Learning, Algorithms, SEO & Analytics</b>  
+
+📂 &nbsp; <img src="https://img.icons8.com/fluency/48/source-code.png" width="22" /> &nbsp;  
+All my projects:  
+<a href="https://github.com/mayurbsomayaji">https://github.com/mayurbsomayaji</a>  
+
+✍️ &nbsp; <img src="https://img.icons8.com/fluency/48/edit.png" width="22" /> &nbsp;  
+I write articles on Medium:  
+<a href="https://medium.com/@mayursomayaji132">https://medium.com/@mayursomayaji132</a>  
+
+💬 &nbsp; <img src="https://img.icons8.com/fluency/48/chat.png" width="22" /> &nbsp;  
+Ask me about <b>ETL, Feature Engineering, EDA, Data Analysis</b>  
+
+📧 &nbsp; <img src="https://img.icons8.com/fluency/48/mail.png" width="22" /> &nbsp;  
+Reach me: **mayursomayaji48@gmail.com**  
+
+📄 &nbsp; <img src="https://img.icons8.com/fluency/48/resume.png" width="22" /> &nbsp;  
+My Resume:  
+<a href="https://drive.google.com/file/d/1zxDCt2rl2EAYDpAn3xfNTGznieylAhXZ/view?usp=drive_link">View Resume</a>
+
+</p>
 
 ---
 
